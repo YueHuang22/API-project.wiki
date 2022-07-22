@@ -11,7 +11,9 @@
 ***
 
 ### Redux State Shape
-store = {
+
+    ```json
+    store = {
     session: {},
     events: {
         eventId: {
@@ -30,3 +32,4 @@ store = {
         optionalOrderedList: []
         }
 }
+    ```
