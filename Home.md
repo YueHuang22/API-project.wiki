@@ -4,5 +4,10 @@
 
 ***
 
-### Feature lists
-* redux state
+### Features List
+* Groups
+* Events
+
+***
+
+### Redux State Shape
