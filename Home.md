@@ -31,5 +31,5 @@
         events: {normalizedEventData},
         optionalOrderedList: []
         }
-}
+    }
     ```
