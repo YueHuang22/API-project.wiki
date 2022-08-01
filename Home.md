@@ -1,11 +1,7 @@
 
 ***
 
-### Features List
-* Groups
-* Events
 
-***
 
 ### Redux State Shape
 
