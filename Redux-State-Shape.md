@@ -2,22 +2,26 @@
 
     
     store = {
-    session: {},
-    events: {
-        eventId: {
-            eventData,
-            groupId: "groupType string", //this is categoryId in the db schema image
-            user: {user who is hosting event},
-            venue: {
-                venueData
-            }
-        optionalOrderedList: []
-        },
+    session: {
+        firstName,
+        lastName,
+        email,
+        password
+    },
     groups: {
         normalizedGroupData,
         users: {normalizedUserData},
         events: {normalizedEventData},
-        optionalOrderedList: []
         }
-    }
+    },
+    events: {
+        eventId: {
+            eventData,
+            groupId,
+            user: {user who is hosting event},
+            venue: {
+                venueData
+            }
+        },
+    
     
