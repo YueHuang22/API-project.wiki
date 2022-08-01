@@ -1,4 +1,3 @@
-### Redux State Shape
 
     
     store = {
